@@ -1,0 +1,30 @@
+.page { display: grid; grid-template-columns: 1fr 640px; gap: 80px; padding: 96px 0 var(--section); align-items: start; }
+.intro { display: flex; flex-direction: column; gap: 24px; position: sticky; top: 120px; }
+.next { display: flex; flex-direction: column; margin-top: 16px; border-top: 1px solid var(--rule); }
+.next li { display: grid; grid-template-columns: 36px 1fr; padding: 16px 0; border-bottom: 1px solid var(--rule); color: var(--text-2); }
+.next li span { color: var(--text-3); font-weight: 500; font-size: 15px; }
+.direct { display: flex; flex-direction: column; gap: 6px; }
+
+.card { background: var(--graphite); border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 20px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 8px; }
+.field label { font-size: 14px; font-weight: 500; color: var(--text-2); }
+.optional { color: var(--text-3); font-weight: 400; }
+.field input, .field select, .field textarea {
+  width: 100%; background: var(--ground); border: 1px solid var(--rule); border-radius: 12px; padding: 13px 16px; font-size: 16px; line-height: 22px;
+}
+.field textarea { resize: vertical; min-height: 140px; }
+.field select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--text-2) 50%), linear-gradient(135deg, var(--text-2) 50%, transparent 50%); background-position: calc(100% - 22px) 50%, calc(100% - 17px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 40px; }
+.field ::placeholder { color: var(--text-3); }
+.field :focus-visible { outline-offset: 2px; border-radius: 12px; }
+.field [aria-invalid="true"] { border-color: var(--danger); }
+.error { color: var(--danger); font-size: 14px; line-height: 20px; }
+.planNote { font-size: 15px; color: var(--text-2); padding-bottom: 4px; border-bottom: 1px solid var(--rule); }
+.planNote strong { color: var(--text); font-weight: 600; }
+.actions { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 8px; }
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.doneTitle { font-size: 36px; line-height: 42px; font-weight: 600; letter-spacing: -1px; }
+.doneBody { color: var(--text-2); }
+
+@media (max-width: 1100px) { .page { grid-template-columns: 1fr; gap: 40px; padding-top: 56px; } .intro { position: static; } }
+@media (max-width: 600px) { .card { padding: 24px 20px; border-radius: 24px; } .row { grid-template-columns: 1fr; } }
